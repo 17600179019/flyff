@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+opencv_demo_output/
+dist/opencv_demo_output/
+_pyinstaller_build*/
+_pyinstaller_spec*/
